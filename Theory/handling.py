@@ -14,4 +14,17 @@ print(df.isnull().sum())
 print(df.duplicated())
 df=df.drop_duplicates()
 
-category_reports=df.groupby("Catogory").agg()
+# category_reports=df.groupby("Catogory").agg()
+
+student=pd.DataFrame({
+    "Rno":[101,102,103],
+    "Name":["Ashish","Charu","Dev"]
+})
+marks=pd.DataFrame({
+    "Rno":[101,102,103],
+    "NT":[90,86,83]
+})
+result=pd.merge(student,marks,on="Rno")
+print(result)
+result=pd.merge(student,marks,on="Rno",how="left")
+print(result)
