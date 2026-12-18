@@ -28,3 +28,11 @@ result=pd.merge(student,marks,on="Rno")
 print(result)
 result=pd.merge(student,marks,on="Rno",how="left")
 print(result)
+
+sensor_data=pd.DataFrame({
+    "Data":[
+        "2026-12-01 09:00","2026-12-01 10:00","2026-12-01 11:00",
+        "2026-12-02 09:00","2026-12-02 10:00"
+    ],
+    "Temp":[32,33,30,28,31]
+})
