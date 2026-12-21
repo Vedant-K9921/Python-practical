@@ -23,3 +23,11 @@ median_speeding=crashes['speeding'].median()
 high_speed=crashes[crashes['speeding']>median_speeding]
 
 print(high_speed.head(5))
+
+plt.figure(figsize=(8,6))
+plt.scatter(crashes["alcohol"],crashes["speeding"])
+plt.xlabel("Alcohol related")
+plt.ylabel("Speeding Rate")
+plt.title("Scatter Plotter")
+plt.grid(True)
+plt.show()
